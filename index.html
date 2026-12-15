@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="icon.png">
+  <title>Ajedrez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>ORTIZ STUDIOS</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#lecciones">Lecciones</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-texto">
+        <div class="marca">Ajedrez</div>
+        <h1>MAESTRÍA</h1>
+      </div>
+      <button type="button" id="btn-comenzar">Comenzar</button>
+      <div class="rey">♚</div>
+    </section>
+
+    <section id="lecciones" class="lecciones">
+      <h2>Lecciones</h2>
+
+      <div class="progreso-box">
+        <div class="progreso-info">
+          <span>Tu progreso</span>
+          <span id="progreso-texto">0% (0/2)</span>
+        </div>
+        <div class="progreso-barra">
+          <div id="progreso-relleno" class="progreso-relleno"></div>
+        </div>
+      </div>
+
+      <div class="tarjetas">
+        <div class="card" data-id="peon">
+          <h3>El Peón</h3>
+          <p>Haz clic para marcar como aprendido</p>
+        </div>
+        <div class="card" data-id="caballo">
+          <h3>El Caballo</h3>
+          <p>Haz clic para marcar como aprendido</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Proyecto de ajedrez
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
